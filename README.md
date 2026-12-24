@@ -66,7 +66,7 @@ I'm a **Full Stack Developer and Technical Lead** with **8+ years** of experienc
 
 <img src="https://streak-stats.demolab.com/?user=saurabh890gupta&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=saurabh890gupta&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=saurabh890gupta&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
 
 </div>
 
