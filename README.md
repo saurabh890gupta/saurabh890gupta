@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Saurabh%20Gupta&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Technical%20Lead%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=18" width="100%" alt="Saurabh Gupta" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=MEAN+Stack+Developer;8%2B+Years+of+Experience;Building+Scalable+Web+Applications;Exploring+Generative+AI+%26+RAG" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Building+Scalable+Web+Applications;Exploring+Generative+AI+%26+RAG" alt="Typing intro" />
 
 <br/>
 
