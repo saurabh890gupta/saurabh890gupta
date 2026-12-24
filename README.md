@@ -1,18 +1,83 @@
-# 💫 About Me:
-# Hi, I'm Saurabh Gupta 👋<br><br>### Technical Lead | Full Stack Developer | MEAN Stack Developer<br><br>I'm a Full Stack Developer and Technical Lead passionate about building scalable, reliable, and high-performance web applications.<br><br>I work primarily with Angular, TypeScript, Node.js, JavaScript, MongoDB, and React.js. I'm also exploring Generative AI and building AI-powered applications.<br><br>### 🛠️ Technical Skills<br><br>- **Frontend:** Angular, React.js, TypeScript, JavaScript, HTML, CSS<br>- **Backend:** Node.js, Express.js, REST APIs<br>- **Databases:** MongoDB, MySQL<br>- **Cloud:** AWS, EC2<br>- **AI:** Generative AI, OpenAI API, LLMs, RAG, Prompt Engineering<br><br>### 🚀 Areas of Interest<br><br>- Full Stack Application Development<br>- System Design and Architecture<br>- REST API Development<br>- Generative AI and AI-powered Applications<br>- Cloud Infrastructure and Deployment<br><br>### 🔗 Connect With Me<br><br>- **LinkedIn:** https://www.linkedin.com/in/saurabh-gupta-dev<br>- **GitHub:** https://github.com/saurabh890gupta<br><br>---<br><br>⭐ Thanks for visiting my profile!<br>
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Saurabh%20Gupta&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Technical%20Lead%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=18" width="100%" alt="Saurabh Gupta" />
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/saurabh-gupta-dev) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:saurabh.gup890@gmail.com) 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=MEAN+Stack+Developer;8%2B+Years+of+Experience;Building+Scalable+Web+Applications;Exploring+Generative+AI+%26+RAG" alt="Typing intro" />
 
-# 💻 Tech Stack:
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![RxJS](https://img.shields.io/badge/rxjs-%23B7178C.svg?style=for-the-badge&logo=reactivex&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=saurabh890gupta&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=saurabh890gupta&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=saurabh890gupta&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saurabh-gupta-dev)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saurabh.gup890@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saurabh890gupta)
+![Profile Views](https://komarev.com/ghpvc/?username=saurabh890gupta&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS)
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=saurabh890gupta&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👨‍💻 About Me
+
+I'm a **Full Stack Developer and Technical Lead** with **8+ years** of experience, passionate about building scalable, reliable and high-performance web applications.
+
+- 🔭 Working mainly with **Angular, TypeScript, Node.js, MongoDB and React.js**
+- 🤖 Exploring **Generative AI** and building AI-powered applications
+- 🏗️ Interested in **System Design, Architecture and REST API development**
+- ☁️ Deploying and managing apps on **AWS (EC2)**
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### Frontend
+<img src="https://skillicons.dev/icons?i=angular,react,ts,js,rxjs,html,css" alt="Angular, React, TypeScript, JavaScript, RxJS, HTML, CSS" />
+
+### Backend & Databases
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,redis" alt="Node.js, Express, MongoDB, MySQL, Redis" />
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+
+### Cloud & DevOps
+<img src="https://skillicons.dev/icons?i=aws,nginx,jenkins,cloudflare,heroku,vercel" alt="AWS, Nginx, Jenkins, Cloudflare, Heroku, Vercel" />
+
+### Tools & Testing
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,bitbucket,jest" alt="Git, GitHub, GitLab, Bitbucket, Jest" />
+
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+
+### Generative AI
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-0ea5e9?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-10b981?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-f59e0b?style=for-the-badge)
+
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="./profile/stats.svg" alt="GitHub stats" />
+<img height="170" src="./profile/top-langs.svg" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com/?user=saurabh890gupta&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=saurabh890gupta&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 🤝 Let's Connect & Build Something Great
+
+⭐ Thanks for visiting my profile!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer" />
+
+</div>
