@@ -71,6 +71,14 @@ I'm a **Full Stack Developer and Technical Lead** with **8+ years** of experienc
 </div>
 
 ---
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saurabh890gupta/saurabh890gupta/output/snake-dark.svg" />
+  <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/saurabh890gupta/saurabh890gupta/output/snake.svg" />
+</picture>
+
+</div>
 
 <div align="center">
 
